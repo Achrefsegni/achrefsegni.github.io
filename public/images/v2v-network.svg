@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="40" x2="900" y2="540" gradientUnits="userSpaceOnUse"><stop stop-color="#19372F"/><stop offset="1" stop-color="#10211F"/></linearGradient>
+    <linearGradient id="road" x1="180" y1="270" x2="820" y2="420" gradientUnits="userSpaceOnUse"><stop stop-color="#B9ED72"/><stop offset="1" stop-color="#70B989"/></linearGradient>
+    <filter id="shadow" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB" filterUnits="objectBoundingBox"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect width="1000" height="560" rx="28" fill="url(#bg)"/>
+  <circle cx="500" cy="276" r="205" stroke="#B9ED72" stroke-opacity=".07" stroke-width="1"/>
+  <circle cx="500" cy="276" r="155" stroke="#B9ED72" stroke-opacity=".1" stroke-width="1" stroke-dasharray="5 10"/>
+  <path d="M150 280H850" stroke="#91A99A" stroke-opacity=".22" stroke-width="2" stroke-dasharray="8 10"/>
+  <path d="M265 258C350 180 410 180 500 258C590 336 650 336 735 258" stroke="url(#road)" stroke-width="3" stroke-dasharray="7 9"/>
+  <circle cx="500" cy="258" r="46" fill="#B9ED72" fill-opacity=".08"/>
+  <circle cx="500" cy="258" r="28" fill="#B9ED72" fill-opacity=".14" stroke="#B9ED72" stroke-opacity=".55"/>
+  <path d="M500 239V277M481 258H519" stroke="#D8F6AA" stroke-width="2" stroke-linecap="round"/>
+  <g transform="translate(158 198)">
+    <rect width="212" height="160" rx="18" fill="#F4F5EF"/>
+    <rect x="18" y="18" width="176" height="18" rx="9" fill="#E4E9DF"/>
+    <circle cx="31" cy="27" r="4" fill="#88AA76"/><circle cx="46" cy="27" r="4" fill="#D4A267"/>
+    <rect x="21" y="66" width="67" height="43" rx="10" fill="#EAF0E4"/>
+    <path d="M32 96 44 81 55 92 66 76 78 97" stroke="#70A26A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="102" y="66" width="89" height="9" rx="4.5" fill="#CFD9CB"/>
+    <rect x="102" y="83" width="67" height="7" rx="3.5" fill="#E1E7DE"/>
+    <rect x="102" y="98" width="80" height="7" rx="3.5" fill="#E1E7DE"/>
+    <rect x="21" y="126" width="169" height="14" rx="7" fill="#B9ED72"/>
+    <text x="27" y="137" fill="#183328" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="1">STM32 · CAN · LORA</text>
+  </g>
+  <g transform="translate(630 198)">
+    <rect width="212" height="160" rx="18" fill="#F4F5EF"/>
+    <rect x="18" y="18" width="176" height="18" rx="9" fill="#E4E9DF"/>
+    <circle cx="31" cy="27" r="4" fill="#88AA76"/><circle cx="46" cy="27" r="4" fill="#D4A267"/>
+    <rect x="21" y="63" width="170" height="60" rx="10" fill="#EAF0E4"/>
+    <path d="M34 105 53 96 72 101 91 80 110 88 130 70 151 78 177 66" stroke="#4E8B67" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="177" cy="66" r="5" fill="#B9ED72" stroke="#4E8B67" stroke-width="2"/>
+    <rect x="22" y="137" width="63" height="6" rx="3" fill="#7D9B77"/>
+    <rect x="95" y="137" width="39" height="6" rx="3" fill="#CFD9CB"/>
+    <text x="20" y="51" fill="#334A3F" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">ROAD ALERT · 20 MS</text>
+  </g>
+  <g fill="#D8F6AA"><circle cx="250" cy="156" r="3"/><circle cx="759" cy="390" r="3"/><circle cx="570" cy="139" r="2"/><circle cx="426" cy="415" r="2"/></g>
+  <text x="54" y="510" fill="#ADC1B3" font-family="monospace" font-size="12" letter-spacing="2">TWO NODES · REAL-TIME HAZARD CLASSIFICATION</text>
+  <text x="874" y="510" text-anchor="end" fill="#B9ED72" font-family="monospace" font-size="12" letter-spacing="2">V2V / 2025</text>
+</svg>

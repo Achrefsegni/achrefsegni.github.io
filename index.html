@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a1b">
+  <meta name="description" content="Achref Segni — Embedded Systems and IoT Engineer focused on firmware, connected systems, and TinyML.">
+  <title>Achref Segni | Embedded Systems &amp; IoT Engineer</title>
+  <style>
+    :root {
+      --ink: #172321;
+      --muted: #61716b;
+      --paper: #f4f6f2;
+      --white: #fff;
+      --dark: #101a1b;
+      --green: #b9ed72;
+      --line: #dce3dd;
+      --max: 1080px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 2px solid #6b9251; outline-offset: 4px; }
+    .wrap { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
+
+    .topbar {
+      position: sticky;
+      z-index: 5;
+      top: 0;
+      color: var(--white);
+      background: rgb(16 26 27 / 96%);
+      border-bottom: 1px solid rgb(255 255 255 / 12%);
+      backdrop-filter: blur(12px);
+    }
+    .nav {
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .logo { font-size: 21px; font-weight: 800; letter-spacing: -1px; }
+    .logo span { color: var(--green); }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 24px; font-size: 12px; }
+    .nav-links a { color: #d0d9d4; }
+    .nav-links a:hover { color: var(--green); }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 88px 0 72px;
+      color: var(--white);
+      background:
+        radial-gradient(ellipse at 78% 35%, rgb(57 99 79 / 35%), transparent 42%),
+        var(--dark);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      align-items: center;
+      gap: 56px;
+    }
+    .eyebrow {
+      margin: 0 0 17px;
+      color: #779078;
+      font-family: "Courier New", monospace;
+      font-size: 10px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .hero .eyebrow { color: #bdc9c1; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      max-width: 650px;
+      margin-bottom: 20px;
+      font-size: clamp(42px, 6vw, 68px);
+      font-weight: 700;
+      letter-spacing: -.065em;
+      line-height: 1.08;
+    }
+    h1 span, .contact h2 span { color: var(--green); }
+    .intro { max-width: 580px; color: #b7c2bc; font-size: 15px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .button {
+      display: inline-flex;
+      min-height: 46px;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding: 0 16px;
+      border: 1px solid transparent;
+      border-radius: 3px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .button-primary { background: var(--green); color: var(--dark); }
+    .button-secondary { border-color: #64736b; color: var(--white); }
+    .socials { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 30px; color: #c2cdc6; font-size: 11px; }
+    .socials a:hover { color: var(--green); }
+
+    .system-card {
+      padding: 25px;
+      border: 1px solid rgb(255 255 255 / 15%);
+      border-radius: 5px;
+      background: linear-gradient(145deg, #213632, #162322);
+      box-shadow: 0 24px 70px rgb(0 0 0 / 20%);
+    }
+    .card-label { color: #a4b5aa; font: 9px "Courier New", monospace; letter-spacing: .09em; }
+    .system-card h2 { margin: 31px 0 5px; font-size: 30px; letter-spacing: -.05em; line-height: 1.15; }
+    .card-caption { color: #b5c1b9; font-size: 11px; }
+    .flow {
+      display: grid;
+      grid-template-columns: 1fr 25px 1fr 25px 1fr;
+      align-items: center;
+      gap: 5px;
+      margin: 27px 0;
+    }
+    .node { text-align: center; }
+    .node-icon {
+      width: 39px;
+      height: 39px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 8px;
+      border: 1px solid #819e77;
+      border-radius: 9px;
+      color: var(--green);
+      font: 10px "Courier New", monospace;
+    }
+    .node strong { display: block; color: #f3f6f1; font-size: 10px; }
+    .node small { display: block; color: #9eaea4; font: 8px "Courier New", monospace; }
+    .flow-line { height: 1px; background: #79917e; }
+    .metric {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      padding-top: 17px;
+      border-top: 1px solid rgb(255 255 255 / 13%);
+    }
+    .metric strong { color: var(--green); font-size: 30px; line-height: 1; }
+    .metric span { color: #b4c0b8; font: 8px/1.6 "Courier New", monospace; }
+
+    section.content { padding: 82px 0; }
+    .section-head { margin-bottom: 35px; }
+    .section-head h2, .about h2, .contact h2 {
+      margin-bottom: 0;
+      font-size: clamp(32px, 4vw, 47px);
+      letter-spacing: -.06em;
+      line-height: 1.15;
+    }
+    .section-head h2 span, .about h2 span { color: #728775; }
+    .about { background: var(--white); }
+    .about-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 70px; }
+    .about-copy { color: var(--muted); font-size: 13px; }
+    .about-copy .lead { color: var(--ink); font-size: 17px; font-weight: 700; }
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 26px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+    .facts span, .facts strong { display: block; }
+    .facts span { color: #7b8a81; font: 8px "Courier New", monospace; text-transform: uppercase; }
+    .facts strong { margin-top: 5px; font-size: 10px; line-height: 1.5; }
+
+    .skills { background: #edf1eb; }
+    .skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .skill {
+      min-height: 145px;
+      padding: 17px;
+      border: 1px solid #dbe2da;
+      border-radius: 3px;
+      background: rgb(255 255 255 / 65%);
+    }
+    .skill small { color: #819080; font: 9px "Courier New", monospace; }
+    .skill h3 { margin: 13px 0 6px; font-size: 12px; }
+    .skill p { margin: 0; color: var(--muted); font-size: 10px; line-height: 1.8; }
+
+    .experience-list { border-top: 1px solid var(--line); }
+    .job {
+      display: grid;
+      grid-template-columns: .65fr 1.35fr;
+      gap: 55px;
+      padding: 30px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .date { font: 10px "Courier New", monospace; }
+    .place { display: block; margin-top: 6px; color: #78877e; font-size: 9px; }
+    .job-type { margin: 0 0 5px; color: #78877e; font: 9px "Courier New", monospace; text-transform: uppercase; }
+    .job h3 { margin: 0; font-size: 20px; letter-spacing: -.04em; }
+    .company { margin: 4px 0 14px; color: #65736c; font-size: 12px; }
+    .job ul, .project ul { padding-left: 18px; color: #53635b; font-size: 11px; }
+    .job li, .project li { margin: 5px 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+    .tags span {
+      padding: 4px 7px;
+      border: 1px solid #dce3dd;
+      border-radius: 2px;
+      color: #596961;
+      font: 8px "Courier New", monospace;
+    }
+
+    .projects { background: var(--white); }
+    .projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
+    .project {
+      overflow: hidden;
+      border: 1px solid #e0e6df;
+      border-radius: 4px;
+      background: #fff;
+    }
+    .project-art {
+      min-height: 150px;
+      display: grid;
+      place-items: center;
+      color: var(--green);
+      background: radial-gradient(ellipse at center, #2a4940, #142321 70%);
+      font: 12px "Courier New", monospace;
+      letter-spacing: .08em;
+    }
+    .project-body { padding: 20px; }
+    .project-meta { display: flex; justify-content: space-between; gap: 10px; color: #7b8981; font: 8px "Courier New", monospace; text-transform: uppercase; }
+    .project h3 { margin: 9px 0; font-size: 20px; letter-spacing: -.04em; }
+    .project p { color: var(--muted); font-size: 11px; }
+    .project ul { font-size: 10px; }
+    .project-link { display: inline-block; margin-top: 14px; color: #46623d; font-size: 11px; font-weight: 700; }
+
+    .education { background: #edf1eb; }
+    .education-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 70px; }
+    .degree { display: grid; grid-template-columns: 110px 1fr; gap: 15px; padding-bottom: 19px; margin-bottom: 19px; border-bottom: 1px solid #d5ded5; }
+    .degree time { color: #78877e; font: 9px "Courier New", monospace; }
+    .degree h3 { margin: 0 0 4px; font-size: 13px; }
+    .degree p { margin: 0; color: #718079; font-size: 11px; }
+    .languages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 25px; }
+    .languages div { display: flex; flex-direction: column; }
+    .languages span { color: #78877e; font: 8px "Courier New", monospace; text-transform: uppercase; }
+    .languages strong { font-size: 12px; }
+
+    .contact { padding: 65px 0; color: var(--white); background: var(--dark); }
+    .contact-grid { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+    .contact h2 span { color: var(--green); }
+    .contact p { max-width: 480px; margin: 14px 0 0; color: #b3c0b8; font-size: 12px; }
+    .contact-links { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+    .contact-links a:not(.button) { color: #d2ddd5; font-size: 11px; }
+    footer { padding: 20px 0; color: #acb8b0; background: #0b1314; font-size: 10px; }
+    .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    footer p { margin: 0; }
+
+    @media (max-width: 820px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 35px; }
+      .system-card { max-width: 520px; }
+      .skills-grid { grid-template-columns: repeat(2, 1fr); }
+      .about-grid, .education-grid { gap: 35px; }
+    }
+    @media (max-width: 600px) {
+      .wrap { width: calc(100% - 32px); }
+      .nav { align-items: flex-start; padding: 15px 0; }
+      .nav-links { justify-content: flex-end; gap: 8px 13px; max-width: 250px; font-size: 10px; }
+      .hero { padding: 55px 0 42px; }
+      h1 { font-size: 43px; }
+      .system-card { padding: 19px; }
+      .system-card h2 { margin-top: 24px; }
+      section.content { padding: 62px 0; }
+      .about-grid, .education-grid, .job { grid-template-columns: 1fr; gap: 20px; }
+      .facts { gap: 8px; }
+      .facts strong { font-size: 9px; }
+      .skills-grid, .projects-grid { grid-template-columns: 1fr; }
+      .skill { min-height: 0; }
+      .job { padding: 24px 0; }
+      .date { display: flex; justify-content: space-between; gap: 12px; }
+      .place { margin: 0; text-align: right; }
+      .contact-grid { align-items: flex-start; flex-direction: column; }
+      .contact-links { width: 100%; }
+      .contact-links .button { width: 100%; justify-content: space-between; }
+      .footer-row { font-size: 9px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="logo" href="#top">AS<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-grid wrap">
+        <div>
+          <p class="eyebrow">Embedded systems · IoT · TinyML</p>
+          <h1>Connected systems that work <span>in the real world.</span></h1>
+          <p class="intro">I’m Achref, an embedded systems and IoT engineer working across firmware, electronics, wireless communication, and AI integration.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#projects">Explore my work ↓</a>
+            <a class="button button-secondary" href="mailto:segniachref4@gmail.com">Let’s talk ↗</a>
+          </div>
+          <div class="socials">
+            <a href="https://linkedin.com/in/achref-segni/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/Achrefsegni" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="mailto:segniachref4@gmail.com">Email ↗</a>
+          </div>
+        </div>
+
+        <div class="system-card">
+          <span class="card-label">FIELD NOTES / 001</span>
+          <h2>From sensor<br>to signal.</h2>
+          <p class="card-caption">A connected water-quality monitoring workflow</p>
+          <div class="flow" aria-label="Sensors connect to STM32, then to a dashboard">
+            <div class="node"><span class="node-icon">SEN</span><strong>Sensors</strong><small>7 parameters</small></div>
+            <span class="flow-line"></span>
+            <div class="node"><span class="node-icon">STM</span><strong>STM32</strong><small>Firmware + TinyML</small></div>
+            <span class="flow-line"></span>
+            <div class="node"><span class="node-icon">↗</span><strong>Dashboard</strong><small>Wi-Fi · ThingsBoard</small></div>
+          </div>
+          <div class="metric"><strong>99.4%</strong><span>capture rate in daily tests<br>across several weeks</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content about" id="about">
+      <div class="about-grid wrap">
+        <div>
+          <p class="eyebrow">01 / About me</p>
+          <h2>Curious by nature.<br><span>Engineer by practice.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p class="lead">I specialize in STM32 C firmware development, sensor integration, and connected-system design.</p>
+          <p>I enjoy bringing hardware and software together—from electronic design and wireless communications to system validation and TinyML model integration. My experience also includes industrial automation and project management.</p>
+          <div class="facts">
+            <div><span>Based in</span><strong>Luxembourg</strong></div>
+            <div><span>Focus</span><strong>Embedded &amp; connected systems</strong></div>
+            <div><span>Open to</span><strong>Relocation in France</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content skills" id="skills">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">02 / What I work with</p>
+          <h2>A practical <span>toolkit.</span></h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill"><small>01</small><h3>Programming Languages</h3><p>Embedded C, C++, Python, MATLAB</p></article>
+          <article class="skill"><small>02</small><h3>Microcontrollers</h3><p>STM32 (Nucleo STM32H5), ESP32, Arduino, Raspberry Pi</p></article>
+          <article class="skill"><small>03</small><h3>Firmware &amp; Design</h3><p>STM32CubeIDE, FreeRTOS, sensor integration, PCB (KiCad)</p></article>
+          <article class="skill"><small>04</small><h3>Interfaces &amp; Communication</h3><p>I²C, SPI, UART, CAN, LoRa, nRF, ADC, PWM, GPIO</p></article>
+          <article class="skill"><small>05</small><h3>IoT &amp; Embedded AI</h3><p>TinyML, anomaly detection, MQTT, dashboards, cloud</p></article>
+          <article class="skill"><small>06</small><h3>Tools &amp; Testing</h3><p>Git, Linux, Bash, JTAG, validation, defect management, unit and integration testing</p></article>
+          <article class="skill"><small>07</small><h3>Industrial Automation</h3><p>Schneider Electric PLCs, IEC 61131-3</p></article>
+          <article class="skill"><small>08</small><h3>Project Management</h3><p>Team coordination, schedule and resource management, Agile/Scrum, QA</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content" id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">03 / Where I’ve contributed</p>
+          <h2>Experience in <span>practice.</span></h2>
+        </div>
+        <div class="experience-list">
+          <article class="job">
+            <div class="date">March 2026 — Present<span class="place">Luxembourg</span></div>
+            <div>
+              <p class="job-type">Embedded systems · IoT</p>
+              <h3>Embedded Systems &amp; IoT Developer</h3>
+              <p class="company">University of Luxembourg (AE3S)</p>
+              <ul>
+                <li>Developed STM32 C firmware for acquiring and calibrating 7 water-quality parameters.</li>
+                <li>Designed the system schematic and PCB, integrating acquisition modules and microcontrollers.</li>
+                <li>Connected STM32 to ESP32 to send measurements over Wi-Fi to a local dashboard.</li>
+                <li>Developed a Python script to display measurements on the ThingsBoard cloud dashboard.</li>
+                <li>Achieved a 99.4% capture rate in daily tests lasting over 2 hours across several weeks.</li>
+                <li>Deployed 2 TinyML models on STM32 for classification and anomaly detection.</li>
+              </ul>
+              <div class="tags"><span>Embedded C</span><span>STM32</span><span>ESP32</span><span>KiCad</span><span>Wi-Fi</span><span>Python</span><span>ThingsBoard</span><span>TinyML</span></div>
+            </div>
+          </article>
+
+          <article class="job">
+            <div class="date">October 2024 — January 2026<span class="place">Remote · Part-time</span></div>
+            <div>
+              <p class="job-type">Project management</p>
+              <h3>Project Manager</h3>
+              <p class="company">Easy Ways Studio</p>
+              <ul>
+                <li>Coordinated a 10-person team on web and mobile projects for clients.</li>
+                <li>Contributed to delivering more than 5 projects featuring AI capabilities.</li>
+                <li>Translated client needs into technical specifications and contributed to system architecture.</li>
+              </ul>
+              <div class="tags"><span>Web</span><span>Mobile</span><span>AI integration</span><span>Technical specifications</span></div>
+            </div>
+          </article>
+
+          <article class="job">
+            <div class="date">July 2025 — September 2025<span class="place">Remote</span></div>
+            <div>
+              <p class="job-type">Automation · Control systems</p>
+              <h3>Automation &amp; Control Systems Intern</h3>
+              <p class="company">Tabreed Thermal Control Canada</p>
+              <ul>
+                <li>Programmed Schneider Electric PLC logic in accordance with IEC 61131-3.</li>
+                <li>Tested six operating sequences for thermal systems.</li>
+                <li>Developed a Python/ML/MQTT prototype to predict defrosting needs within 60 minutes using simulated sensor data.</li>
+              </ul>
+              <div class="tags"><span>Python</span><span>MQTT</span><span>Machine learning</span><span>Schneider Electric PLCs</span><span>IEC 61131-3</span></div>
+            </div>
+          </article>
+
+          <article class="job">
+            <div class="date">July 2024 — August 2024<span class="place">Tunis</span></div>
+            <div>
+              <p class="job-type">Internet of Things</p>
+              <h3>IoT Intern</h3>
+              <p class="company">Reschool</p>
+              <ul>
+                <li>Developed a smart waste bin based on ESP32-CAM.</li>
+                <li>Implemented computer vision to classify waste in real time.</li>
+                <li>Integrated AI-based classification into the bin’s embedded operation.</li>
+              </ul>
+              <div class="tags"><span>ESP32-CAM</span><span>Computer vision</span><span>AI classification</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content projects" id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">04 / Selected work</p>
+          <h2>Projects built to <span>solve.</span></h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project">
+            <div class="project-art">NODE 01 &nbsp; · &nbsp; LoRa V2V &nbsp; · &nbsp; NODE 02</div>
+            <div class="project-body">
+              <div class="project-meta"><span>Embedded systems · V2V</span><span>2025</span></div>
+              <h3>Road Hazard Detection</h3>
+              <p>A two-node vehicle-to-vehicle prototype for detecting road hazards and relaying alerts.</p>
+              <ul>
+                <li>Integrated Raspberry Pi classification with STM32 nodes and CAN bus.</li>
+                <li>Achieved 98% accuracy, 20 ms alert latency, and a tested LoRa range of 90 m.</li>
+              </ul>
+              <div class="tags"><span>Raspberry Pi</span><span>STM32</span><span>CAN</span><span>LoRa</span></div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-art">IEEE COMPETITION &nbsp; · &nbsp; WIRELESS ROBOT</div>
+            <div class="project-body">
+              <div class="project-meta"><span>Robotics · Wireless control</span><span>2024</span></div>
+              <h3>Autonomous Off-Road Robot</h3>
+              <p>Designed the electrical and mechanical systems for a wireless off-road robot.</p>
+              <ul>
+                <li>Implemented motor speed control using PWM.</li>
+                <li>Developed an nRF link to a custom-built remote control.</li>
+              </ul>
+              <div class="tags"><span>Arduino</span><span>PWM</span><span>nRF</span><span>KiCad</span><span>Onshape</span></div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-art">FPL PREDICTIONS &nbsp; · &nbsp; XGBOOST</div>
+            <div class="project-body">
+              <div class="project-meta"><span>Machine learning · Web app</span><span>2025</span></div>
+              <h3>FPL Predictor Pro</h3>
+              <p>A Streamlit app predicting next-gameweek points using XGBoost and live Fantasy Premier League data.</p>
+              <ul>
+                <li>Trained on current-season data, with features for form, fixture difficulty, and player position.</li>
+                <li>Added a predicted Top 10, team and position filters, team analysis, and transfer suggestions.</li>
+              </ul>
+              <div class="tags"><span>Python</span><span>XGBoost</span><span>scikit-learn</span><span>Streamlit</span><span>FPL API</span></div>
+              <a class="project-link" href="https://github.com/Achrefsegni/fpl-predictor" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content education" id="education">
+      <div class="education-grid wrap">
+        <div>
+          <p class="eyebrow">05 / Foundations</p>
+          <h2>Education &amp;<br><span>languages.</span></h2>
+        </div>
+        <div>
+          <article class="degree">
+            <time>2021 — 2026</time>
+            <div><h3>Engineering Degree in Embedded Electronic Systems</h3><p>Faculty of Sciences of Tunis</p></div>
+          </article>
+          <article class="degree">
+            <time>2021</time>
+            <div><h3>Technical Baccalaureate — High Honors</h3><p>Lycée Pilote Bourguiba, Tunisia</p></div>
+          </article>
+          <div class="languages">
+            <div><span>English</span><strong>Fluent</strong></div>
+            <div><span>French</span><strong>Fluent</strong></div>
+            <div><span>German</span><strong>Basic</strong></div>
+          </div>
+          <p style="margin-top:8px;color:#718079;font-size:10px">Currently learning German.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-grid wrap">
+        <div>
+          <p class="eyebrow">06 / Get in touch</p>
+          <h2>Have a project in mind?<br><span>Let’s make it work.</span></h2>
+          <p>I’m glad to talk about embedded systems, IoT, and thoughtful engineering.</p>
+        </div>
+        <div class="contact-links">
+          <a class="button button-primary" href="mailto:segniachref4@gmail.com">segniachref4@gmail.com ↗</a>
+          <a href="tel:+352661538242">+352 661 538 242</a>
+          <a href="https://linkedin.com/in/achref-segni/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+          <a href="https://github.com/Achrefsegni" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-row wrap">
+      <a class="logo" href="#top">AS<span>.</span></a>
+      <p>Designed and built by Achref Segni.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

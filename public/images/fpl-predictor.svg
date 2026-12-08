@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="67" y1="24" x2="932" y2="554" gradientUnits="userSpaceOnUse"><stop stop-color="#3B245B"/><stop offset="1" stop-color="#1D173B"/></linearGradient>
+    <linearGradient id="accent" x1="328" y1="275" x2="746" y2="405" gradientUnits="userSpaceOnUse"><stop stop-color="#C7F36B"/><stop offset="1" stop-color="#72D1A0"/></linearGradient>
+  </defs>
+  <rect width="1000" height="560" rx="28" fill="url(#bg)"/>
+  <circle cx="842" cy="99" r="143" fill="#D6ADFF" fill-opacity=".06"/>
+  <circle cx="169" cy="464" r="187" fill="#B9ED72" fill-opacity=".05"/>
+  <rect x="112" y="76" width="776" height="385" rx="22" fill="#F7F6F1"/>
+  <path d="M112 99c0-12.703 10.297-23 23-23h730c12.703 0 23 10.297 23 23v38H112V99Z" fill="#ECE9F0"/>
+  <circle cx="140" cy="105" r="6" fill="#CF7E83"/><circle cx="160" cy="105" r="6" fill="#E5B85D"/><circle cx="180" cy="105" r="6" fill="#86B783"/>
+  <text x="221" y="110" fill="#766986" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">FPL PREDICTOR PRO / NEXT GAMEWEEK</text>
+  <rect x="145" y="166" width="181" height="265" rx="15" fill="#F0EEF3"/>
+  <text x="165" y="197" fill="#665575" font-family="Arial,sans-serif" font-size="11" font-weight="700">TOP PREDICTIONS</text>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#373044">
+    <text x="166" y="239">1</text><text x="195" y="239" font-weight="700">Player A</text><text x="286" y="239" text-anchor="end" font-weight="700">9.8</text>
+    <text x="166" y="279">2</text><text x="195" y="279" font-weight="700">Player B</text><text x="286" y="279" text-anchor="end" font-weight="700">8.7</text>
+    <text x="166" y="319">3</text><text x="195" y="319" font-weight="700">Player C</text><text x="286" y="319" text-anchor="end" font-weight="700">8.2</text>
+    <text x="166" y="359">4</text><text x="195" y="359" font-weight="700">Player D</text><text x="286" y="359" text-anchor="end" font-weight="700">7.9</text>
+  </g>
+  <path d="M164 253H307M164 293H307M164 333H307M164 373H307" stroke="#DDD8E2"/>
+  <rect x="350" y="166" width="507" height="152" rx="15" fill="#F0EEF3"/>
+  <text x="376" y="195" fill="#665575" font-family="Arial,sans-serif" font-size="11" font-weight="700">PREDICTED POINTS · FORM &amp; FIXTURE MODEL</text>
+  <path d="M378 279 424 258 470 266 516 225 562 237 608 211 654 223 700 189 746 206 807 177" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M378 279 424 258 470 266 516 225 562 237 608 211 654 223 700 189 746 206 807 177V293H378V279Z" fill="#B9ED72" fill-opacity=".12"/>
+  <g fill="#927CAE" font-family="Arial,sans-serif" font-size="9"><text x="380" y="305">GW 1</text><text x="475" y="305">GW 2</text><text x="570" y="305">GW 3</text><text x="665" y="305">GW 4</text><text x="768" y="305">GW 5</text></g>
+  <rect x="350" y="338" width="507" height="93" rx="15" fill="#F0EEF3"/>
+  <text x="376" y="367" fill="#665575" font-family="Arial,sans-serif" font-size="11" font-weight="700">MODEL INPUTS</text>
+  <rect x="376" y="385" width="98" height="24" rx="12" fill="#E5DFEC"/><text x="425" y="401" text-anchor="middle" fill="#56486C" font-family="Arial,sans-serif" font-size="10">Recent form</text>
+  <rect x="486" y="385" width="121" height="24" rx="12" fill="#E5DFEC"/><text x="546" y="401" text-anchor="middle" fill="#56486C" font-family="Arial,sans-serif" font-size="10">Fixture difficulty</text>
+  <rect x="619" y="385" width="88" height="24" rx="12" fill="#E5DFEC"/><text x="663" y="401" text-anchor="middle" fill="#56486C" font-family="Arial,sans-serif" font-size="10">Position</text>
+  <rect x="719" y="385" width="109" height="24" rx="12" fill="#DDF2C0"/><text x="773" y="401" text-anchor="middle" fill="#49642D" font-family="Arial,sans-serif" font-size="10" font-weight="700">XGBoost</text>
+  <text x="54" y="510" fill="#D0C6DD" font-family="monospace" font-size="12" letter-spacing="2">LIVE DATA · FEATURE ENGINEERING · PLAYER INSIGHTS</text>
+  <text x="874" y="510" text-anchor="end" fill="#C7F36B" font-family="monospace" font-size="12" letter-spacing="2">ML / 2025</text>
+</svg>

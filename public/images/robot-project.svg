@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="72" y1="18" x2="903" y2="556" gradientUnits="userSpaceOnUse"><stop stop-color="#29384B"/><stop offset="1" stop-color="#151E2D"/></linearGradient>
+    <linearGradient id="shell" x1="300" y1="202" x2="720" y2="368" gradientUnits="userSpaceOnUse"><stop stop-color="#E4B56B"/><stop offset="1" stop-color="#C98148"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#D6E0E9" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="1000" height="560" rx="28" fill="url(#bg)"/>
+  <rect width="1000" height="560" rx="28" fill="url(#grid)"/>
+  <path d="M132 397H868" stroke="#D6E0E9" stroke-opacity=".18" stroke-width="2"/>
+  <path d="m184 397 38-57 41 57m472 0 41-62 41 62" stroke="#A8BDCC" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M225 341 294 255 690 255 763 341" fill="#243447" stroke="#D9E1E4" stroke-opacity=".65" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M290 263 346 211 635 211 694 263" fill="#1E2B3A" stroke="#D9E1E4" stroke-opacity=".65" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M310 272H680L734 342H254L310 272Z" fill="url(#shell)" stroke="#F2D09D" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M370 225H475V269H332L370 225ZM495 225H623L664 269H495V225Z" fill="#9CB7C3" fill-opacity=".64" stroke="#DCE6E6" stroke-opacity=".8" stroke-width="2"/>
+  <path d="M453 225V269" stroke="#263849" stroke-width="3"/>
+  <rect x="480" y="284" width="40" height="42" rx="7" fill="#253B47" stroke="#B9ED72" stroke-width="2"/>
+  <path d="M489 307H511M500 296V318" stroke="#B9ED72" stroke-width="2" stroke-linecap="round"/>
+  <path d="M335 281 295 320M653 282 693 320" stroke="#3A4850" stroke-width="9" stroke-linecap="round"/>
+  <g fill="#13191F" stroke="#8CA0AB" stroke-width="4">
+    <circle cx="321" cy="365" r="43"/><circle cx="679" cy="365" r="43"/>
+    <circle cx="321" cy="365" r="16" fill="#AEBBC1"/><circle cx="679" cy="365" r="16" fill="#AEBBC1"/>
+  </g>
+  <path d="M321 335V395M291 365H351M679 335V395M649 365H709" stroke="#25313A" stroke-width="3"/>
+  <path d="M735 202c30-34 67-34 97 0m-76 19c18-20 39-20 57 0m-39 18c6-7 14-7 21 0" stroke="#B9ED72" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <circle cx="773" cy="250" r="4" fill="#B9ED72"/>
+  <text x="54" y="510" fill="#B8C5CE" font-family="monospace" font-size="12" letter-spacing="2">CUSTOM CHASSIS · PWM MOTOR CONTROL · NRF LINK</text>
+  <text x="874" y="510" text-anchor="end" fill="#E4B56B" font-family="monospace" font-size="12" letter-spacing="2">IEEE / 2024</text>
+</svg>
